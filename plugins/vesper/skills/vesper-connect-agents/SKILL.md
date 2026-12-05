@@ -10,13 +10,10 @@ description: Connect an AI agent or MCP client to Vesper (calapi.ai) - register 
 URL: `https://mcp.calapi.ai/mcp` (Streamable HTTP). Use this, not the legacy
 SSE endpoint `https://mcp.calapi.ai/sse`, which exists only for older clients.
 
-Claude Code:
-
-```
-claude mcp add --transport http vesper https://mcp.calapi.ai/mcp --header "Authorization: Bearer $VESPER_API_KEY"
-```
-
-Or in a project `.mcp.json`, with the key kept in the environment:
+Register it in any MCP client that supports remote HTTP servers, with the key
+sent as a bearer token. Keep the key in an environment variable and have the
+client expand it, so the key itself never lands in a config file. Do not paste
+the key into a command or config. Example `.mcp.json`:
 
 ```json
 { "mcpServers": { "vesper": { "type": "http", "url": "https://mcp.calapi.ai/mcp",
@@ -24,8 +21,8 @@ Or in a project `.mcp.json`, with the key kept in the environment:
 ```
 
 Keys are `vsp_mcp_*` or `vsp_live_*`. Use a key made just for the agent so it
-can be revoked alone. Start a new session after adding the server, then check
-with `/mcp`.
+can be revoked alone. Restart the client after adding the server, then check
+its MCP server list.
 
 ## Tools
 
