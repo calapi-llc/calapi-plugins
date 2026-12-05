@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- FatController favicon: squircle-framed amber "FC" monogram on the
+       real brand black (#0a0a0a bg, #f59e0b accent). Letters drawn with
+       explicit tracking so they stay distinct at 16px, not just kerned. -->
+  <rect width="32" height="32" rx="7" fill="#0a0a0a"/>
+  <text x="9.5" y="23.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5"
+        font-weight="700" fill="#f59e0b">F</text>
+  <text x="17.5" y="23.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5"
+        font-weight="700" fill="#f59e0b">C</text>
+</svg>

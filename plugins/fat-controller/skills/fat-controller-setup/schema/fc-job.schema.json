@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fat Controller job definition",
+  "description": "Body for POST /api/jobs on the local Fat Controller daemon (v0.3.x). See references/daemon-api.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "trigger_type", "schedule_type"],
+  "properties": {
+    "name":              { "type": "string", "minLength": 1, "description": "Unique. Identity used for upserts." },
+    "description":        { "type": ["string", "null"] },
+
+    "trigger_type":       { "enum": ["command", "http"] },
+    "command":            { "type": ["string", "null"], "description": "Required when trigger_type=command. Windows: \"& '<exe>' <args>\"." },
+    "http_url":           { "type": ["string", "null"], "format": "uri" },
+    "http_method":        { "enum": ["GET", "POST", "PUT", "PATCH", "DELETE", "HEAD", null] },
+    "http_payload":       { "type": ["object", "null"] },
+
+    "schedule_type":      { "enum": ["cron", "interval", "manual"] },
+    "schedule_config":    { "type": ["object", "null"] },
+
+    "overlap_policy":     { "enum": ["skip", "queue", "allow"], "default": "skip" },
+    "depends_on_job_id":  { "type": ["string", "null"], "description": "Stored but not reliably enforced. Stagger schedules too." },
+    "windowed":           { "type": "boolean", "default": false },
+    "run_on_startup":     { "type": "boolean", "default": false },
+    "enabled":            { "type": "boolean", "default": true },
+
+    "secrets_org_slug":   { "type": ["string", "null"], "description": "Usually set later via CLI /edit, not at create time." },
+    "kind":               { "type": "string" },
+    "singleton":          { "type": "boolean" },
+    "restart_policy":     { "type": "string" },
+    "stop_command":       { "type": ["string", "null"] },
+    "stop_grace_seconds": { "type": "integer", "minimum": 0 }
+  },
+
+  "allOf": [
+    {
+      "if":   { "properties": { "trigger_type": { "const": "command" } } },
+      "then": { "required": ["command"], "properties": { "command": { "type": "string", "minLength": 1 } } }
+    },
+    {
+      "if":   { "properties": { "trigger_type": { "const": "http" } } },
+      "then": { "required": ["http_url"], "properties": { "http_url": { "type": "string", "minLength": 1 } } }
+    },
+    {
+      "if":   { "properties": { "schedule_type": { "const": "interval" } } },
+      "then": {
+        "properties": {
+          "schedule_config": {
+            "type": "object",
+            "required": ["seconds"],
+            "properties": { "seconds": { "type": "integer", "minimum": 1 } }
+          }
+        }
+      }
+    },
+    {
+      "if":   { "properties": { "schedule_type": { "const": "cron" } } },
+      "then": {
+        "properties": {
+          "schedule_config": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "minute":      { "type": "string" },
+              "hour":        { "type": "string" },
+              "day":         { "type": "string" },
+              "month":       { "type": "string" },
+              "day_of_week": { "type": "string" },
+              "tz":          { "type": "string", "description": "IANA name, e.g. America/New_York" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if":   { "properties": { "schedule_type": { "const": "manual" } } },
+      "then": { "properties": { "schedule_config": { "type": "null" } } }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vesper": {
+      "type": "http",
+      "url": "https://mcp.calapi.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${VESPER_API_KEY}"
+      }
+    }
+  }
+}

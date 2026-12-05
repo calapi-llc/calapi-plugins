@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Background rounded square -->
+  <rect width="64" height="64" rx="14" fill="#0F4C5C"/>
+  <!-- Outer diamond — tinted fill + stroke so all four edges read on dark bg -->
+  <rect x="19" y="18" width="22" height="22" rx="4"
+        transform="rotate(45 19 18)"
+        fill="#22D3EE" fill-opacity="0.13"
+        stroke="#22D3EE" stroke-width="2"/>
+  <!-- Inner diamond — solid cyan -->
+  <rect x="25" y="23" width="14" height="14" rx="2.5"
+        transform="rotate(45 25 23)"
+        fill="#22D3EE"/>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "name": "calapi",
+  "interface": {
+    "displayName": "Calapi LLC"
+  },
+  "plugins": [
+    {
+      "name": "fincalapi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fincalapi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Finance"
+    },
+    {
+      "name": "vesper",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vesper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "fat-controller",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fat-controller"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

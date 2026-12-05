@@ -1,0 +1,34 @@
+{
+  "name": "calapi",
+  "owner": {
+    "name": "Calapi LLC",
+    "url": "https://calapi.ai"
+  },
+  "metadata": {
+    "description": "Calapi LLC plugins for Claude Code: FinCal API, Vesper and Fat Controller.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "fincalapi",
+      "source": "./plugins/fincalapi",
+      "description": "Market calendars for agents and automation: is a market open, early closes, business days, T+N settlement, holidays and operating cut-offs for 14 calendars (NYSE, SIFMA-US, LSE, XETRA, JPX and more). Skills plus an optional MCP connection to mcp.fincalapi.com.",
+      "category": "finance",
+      "homepage": "https://fincalapi.com"
+    },
+    {
+      "name": "vesper",
+      "source": "./plugins/vesper",
+      "description": "Vesper (calapi.ai) live-value channels for agents and apps: publish values, subscribe over WebSocket, share channels safely, and connect an assistant through the hosted MCP server. Includes the Excel live-values skill.",
+      "category": "developer-tools",
+      "homepage": "https://calapi.ai"
+    },
+    {
+      "name": "fat-controller",
+      "source": "./plugins/fat-controller",
+      "description": "Fat Controller (fatcontroller.app): install the daemon, create and verify scheduled jobs, build live pages and charts, and configure settings, runners and API tokens.",
+      "category": "developer-tools",
+      "homepage": "https://fatcontroller.app"
+    }
+  ]
+}

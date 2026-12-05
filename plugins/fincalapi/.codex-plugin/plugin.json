@@ -1,0 +1,42 @@
+{
+  "name": "fincalapi",
+  "version": "0.1.0",
+  "description": "Market calendars for agents and automation: is a market open, early closes, business days, T+N settlement, holidays and operating cut-offs for 14 calendars (NYSE, SIFMA-US, LSE, XETRA, JPX and more). Skills plus an optional MCP connection to mcp.fincalapi.com.",
+  "author": {
+    "name": "Calapi LLC",
+    "url": "https://calapi.ai"
+  },
+  "homepage": "https://fincalapi.com",
+  "keywords": [
+    "market-calendar",
+    "trading-calendar",
+    "settlement",
+    "business-days",
+    "holidays",
+    "finance",
+    "nyse",
+    "sifma"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FinCal API",
+    "shortDescription": "Market calendars, settlement",
+    "longDescription": "FinCal API answers market-day questions from maintained calendars: open, closed or early close, close times, next and previous business day, T+N settlement dates, holiday lists, upcoming closures and Fedwire/DTC/NSCC/FICC cut-offs. Two skills teach an agent to answer calendar questions correctly and to build market-day guards into scripts, schedulers and dashboards. A free FinCal API key is required for live data.",
+    "developerName": "Calapi LLC",
+    "category": "Finance",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://fincalapi.com",
+    "defaultPrompt": [
+      "Is NYSE open on 2026-11-27 and when does it close?",
+      "What is the T+1 settlement date for a SIFMA-US trade today?",
+      "Add a market-day guard to this script"
+    ],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "privacyPolicyURL": "https://fincalapi.com/privacy",
+    "termsOfServiceURL": "https://fincalapi.com/terms"
+  }
+}

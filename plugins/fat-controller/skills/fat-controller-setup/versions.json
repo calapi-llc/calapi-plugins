@@ -1,0 +1,17 @@
+{
+  "_comment": "Known-good Fat Controller binary versions and SHA-256 hashes. fc-install.ps1 verifies downloads against these. dl.fatcontroller.app/latest/ moves, so a mismatch means either this file is stale (bump per the CI version-check issue) or the download is suspect. Update deliberately and re-run fc-contract-test.ps1.",
+  "daemon": {
+    "binary": "fatcontroller.exe",
+    "version": "v0.3.11",
+    "url": "https://dl.fatcontroller.app/latest/fatcontroller.exe",
+    "sha256": "63b4d4ef93409475d35ef3a631d50f6d12acaf673144b03921c94db0ff71aa56",
+    "size": 23938312
+  },
+  "cli": {
+    "binary": "fat-controller-cli.exe",
+    "version": "v0.3.11",
+    "url": "https://dl.fatcontroller.app/latest/fat-controller-cli.exe",
+    "sha256": "a82bc8c069dbd1ab005353017b54a81a74d2ca03482cac54bf7aa4881ea37f3c",
+    "size": 22180104
+  }
+}

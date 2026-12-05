@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fincal": {
+      "type": "http",
+      "url": "https://mcp.fincalapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FINCAL_API_KEY}"
+      }
+    }
+  }
+}

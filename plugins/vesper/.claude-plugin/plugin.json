@@ -1,0 +1,20 @@
+{
+  "name": "vesper",
+  "version": "0.1.0",
+  "description": "Vesper (calapi.ai) live-value channels for agents and apps: publish values, subscribe over WebSocket, share channels safely, and connect an assistant through the hosted MCP server. Includes the Excel live-values skill.",
+  "author": {
+    "name": "Calapi LLC",
+    "url": "https://calapi.ai"
+  },
+  "homepage": "https://calapi.ai",
+  "keywords": [
+    "vesper",
+    "calapi",
+    "live-data",
+    "websocket",
+    "channels",
+    "mcp",
+    "excel",
+    "agents"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "fat-controller",
+  "version": "0.1.0",
+  "description": "Fat Controller (fatcontroller.app): install the daemon, create and verify scheduled jobs, build live pages and charts, and configure settings, runners and API tokens.",
+  "author": {
+    "name": "Calapi LLC",
+    "url": "https://calapi.ai"
+  },
+  "homepage": "https://fatcontroller.app",
+  "keywords": [
+    "fat-controller",
+    "fatcontroller",
+    "job-scheduler",
+    "automation",
+    "ops",
+    "runner",
+    "dashboards"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Fat Controller",
+    "shortDescription": "Jobs, pages and runners",
+    "longDescription": "Fat Controller turns scripts, services, watchers and automations into managed jobs that run on the machines where they belong, with team-wide visibility. These skills install and verify the local daemon, define jobs against its REST API and CLI, build live dashboard pages and charts, design Personality Packs, and configure appearance, tokens and machines.",
+    "developerName": "Calapi LLC",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://fatcontroller.app",
+    "defaultPrompt": [
+      "Install Fat Controller and make a job that runs this script daily",
+      "Why won't my Fat Controller job run?",
+      "Build a live dashboard page"
+    ],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "privacyPolicyURL": "https://fatcontroller.app/privacy",
+    "termsOfServiceURL": "https://fatcontroller.app/terms"
+  }
+}
