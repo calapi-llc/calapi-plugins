@@ -77,13 +77,14 @@ rotate.
 
 ## Make a pack
 
-A pack is one folder named by a stable `persona_id` (lowercase, underscores):
+A pack is one folder named by a stable `persona_id` (lowercase, underscores).
+Exact file names are in `references/pack-spec.md`:
 
 ```text
 grace_hopper/
   pack.yaml        brief + metadata (see references/pack-spec.md)
-  portrait.png     660 x 565, monochrome engraving on pure black, no text
-  template.png     1200 x 680 poster with an EMPTY quote area
+  portrait         PNG, 660 x 565, monochrome engraving on pure black, no text
+  template         PNG, 1200 x 680 poster with an EMPTY quote area
   quotes.txt       5-10 quotes, one per line
   sources.md       where every likeness reference came from, and its rights
 ```
@@ -102,7 +103,7 @@ Work in this order - each step is locked before the next:
 4. **Poster template.** Build the 1200 x 680 template on the standard grid -
    masthead, portrait bay, quote module, optional footer triptych - with the
    quote area left empty and black. Measure the `quote_region` rectangle.
-   Anatomy: `assets/poster-anatomy-labeled.png`.
+   Anatomy: the labeled poster diagram in `assets/`.
 5. **Words.** 5-10 quotes with attribution and source, 3-6 ready lines
    ("READY -- ..."), a tagline, three short footer maxims.
 6. **Review** at real sizes with the checklist in `references/review.md`.
@@ -133,6 +134,6 @@ through a view link.
   sources, and never imply endorsement by a real person.
 - Monochrome only: black, white and grays. No color, gradients, glow or
   watermarks in poster art.
-- Never bake quote text into `template.png`; FC draws it live.
+- Never bake quote text into the template image; FC draws it live.
 - Keep `FAT CONTROLLER`, `QUOTE OF THE DAY` and the `FC` insignia exactly as
   the system shows them.
