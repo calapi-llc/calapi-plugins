@@ -35,6 +35,8 @@
       "Connect this assistant to Vesper"
     ],
     "logo": "./assets/logo.svg",
-    "composerIcon": "./assets/logo.svg"
+    "composerIcon": "./assets/logo.svg",
+    "privacyPolicyURL": "https://calapi.ai/privacy",
+    "termsOfServiceURL": "https://calapi.ai/terms"
   }
 }
