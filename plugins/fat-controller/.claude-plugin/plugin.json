@@ -15,5 +15,9 @@
     "ops",
     "runner",
     "dashboards"
-  ]
+  ],
+  "displayName": "Fat Controller",
+  "repository": "https://github.com/calapi-llc/calapi-plugins",
+  "privacyPolicyUrl": "https://fatcontroller.app/privacy",
+  "termsOfServiceUrl": "https://fatcontroller.app/terms"
 }

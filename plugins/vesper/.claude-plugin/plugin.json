@@ -24,5 +24,7 @@
       "description": "Your Vesper key (vsp_mcp_ or vsp_live_) from calapi.ai. Use a key made just for this assistant so it can be revoked alone.",
       "sensitive": true
     }
-  }
+  },
+  "displayName": "Vesper",
+  "repository": "https://github.com/calapi-llc/calapi-plugins"
 }

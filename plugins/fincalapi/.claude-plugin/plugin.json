@@ -25,5 +25,9 @@
       "sensitive": true
     }
   },
-  "privacyPolicyUrl": "https://fincalapi.com/privacy"
+  "privacyPolicyUrl": "https://fincalapi.com/privacy",
+  "displayName": "FinCal API",
+  "repository": "https://github.com/calapi-llc/calapi-plugins",
+  "termsOfServiceUrl": "https://fincalapi.com/terms",
+  "documentationUrl": "https://fincalapi.com/patterns"
 }
