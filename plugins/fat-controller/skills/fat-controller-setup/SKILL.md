@@ -21,8 +21,8 @@ you set one up from zero.
    **org-shared jobs**, and **secrets**. There is a web "Engineer" assistant here.
    This skill has no client for it — for agent/programmatic access to this layer
    (list machines across an org, dispatch start/stop/restart/trigger actions, manage
-   org secrets) use [`fat-controller-mcp`](https://github.com/calapi-llc/fat-controller-mcp),
-   a separate MCP server. This skill only drives layer 2.
+   org secrets) use the separate Fat Controller MCP server (not part of this plugin),
+   which your administrator can provide. This skill only drives layer 2.
 2. **Local daemon** — one per machine, binds `127.0.0.1:7654` **loopback only**,
    lives in the system tray. This is where you do real work: it holds the job
    definitions, runs them, and records run history. It talks to the hosted plane on
