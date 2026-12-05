@@ -52,7 +52,7 @@ echo /jobs | fat-controller-cli.exe                      # piped stdin
 
 `/import`, `/export`, `/personality`, `/engineer` — the CLI lists them but the daemon
 answers "not yet supported". To move a set of jobs between machines, apply them through
-the API (`scripts/fc-apply-jobs.ps1`), not `/export`.
+the API (see `job-recipes.md`), not `/export`.
 
 ### There is no "create job" command
 

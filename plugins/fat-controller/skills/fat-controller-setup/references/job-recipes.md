@@ -5,7 +5,7 @@ Copy the closest one, change the paths and the name, validate against
 
 Rules of thumb:
 
-- **`name` is the identity.** `fc-apply-jobs.ps1` upserts by `name`. Keep it stable and
+- **`name` is the identity.** Upserting is by `name`. Keep it stable and
   human-readable.
 - Windows command → `"& '<exe>' <args>"`, backslashes doubled in JSON.
 - `windowed: true` when a human needs to see the console or interact with a TUI;

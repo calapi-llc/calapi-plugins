@@ -23,7 +23,7 @@ to reach a terminal state, then retry. `GET /api/runs` and look for entries with
 Seen on daemon v0.3.x. The job has one or more runs stuck in `running` or `orphaned`
 from an unclean shutdown, and the daemon won't start a second instance.
 
-`fc-doctor.ps1` reports the orphaned-run count. To clear it (last resort, back up
+The daemon's status shows the orphaned-run count. To clear it (last resort, back up
 first):
 
 ```powershell
@@ -64,14 +64,14 @@ By design — it's loopback only. Tunnel it:
 
 The daemon auto-updates unless pinned. Check `fat-controller-cli -c "/version"` against
 `versions.json` in this repo. Pin updates (`install.md` → "Pinning auto-update"),
-roll forward deliberately, and run `fc-contract-test.ps1` after every bump. Known past
+roll forward deliberately, and re-check the calls in `daemon-api.md` after every bump. Known past
 regressions: the orphaned-run launch guard (v0.3.0), loss of the tabbed terminal, and
 command jobs briefly failing when the body used the `& '...'` prefix.
 
 ## `/import` or `/export` says "not supported"
 
-Correct — the daemon doesn't implement them. Use `scripts/fc-apply-jobs.ps1` to push a
-directory of job JSON files via the API instead.
+Correct — the daemon doesn't implement them. Create the jobs one at a time via the
+API instead (see `job-recipes.md`).
 
 ## CLI prints `Unknown command: c:/program`
 

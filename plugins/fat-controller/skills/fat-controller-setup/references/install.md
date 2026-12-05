@@ -8,8 +8,7 @@ Two binaries:
 | `fat-controller-cli.exe` | Terminal client for the daemon. | `https://dl.fatcontroller.app/latest/fat-controller-cli.exe` |
 
 macOS builds are published by Calapi; the exact `dl.fatcontroller.app` paths differ
-by platform. Linux is unverified. `scripts/fc-install.ps1` targets Windows by default
-and takes `-DaemonUrl` / `-CliUrl` overrides.
+by platform. Linux is unverified. The steps below target Windows.
 
 ## Locations (Windows)
 
@@ -24,7 +23,7 @@ and takes `-DaemonUrl` / `-CliUrl` overrides.
 | Update settings | `%APPDATA%\FatController\update_settings.json` |
 | CLI prefs | `%APPDATA%\FatController\cli_config.json` |
 
-## Install steps (what `fc-install.ps1` automates)
+## Install steps
 
 1. **Download** `fatcontroller.exe` and `fat-controller-cli.exe` from
    `dl.fatcontroller.app`.
@@ -55,7 +54,7 @@ This opens a **browser** for Clerk device authentication. It is interactive — 
 - **Pre-provisioned runner token.** If your plan issues runner tokens, follow the instructions
   that come with the token. Never paste a token into chat, a job definition or a repository.
 
-After enrolment, `fc-doctor.ps1` shows the signed-in email, the runner name, and the
+After enrolment, the daemon's status shows the signed-in email, the runner name, and the
 org slug. The local daemon runs and executes jobs **without** any of this; you only
 need it for org-shared jobs, secrets, and cross-machine visibility in
 `repl.fatcontroller.app`.
@@ -81,9 +80,8 @@ And/or environment variables:
 FATCONTROLLER_AUTO_UPDATE=false
 FATCONTROLLER_CHECK_FOR_UPDATES=false
 ```
-Then upgrade deliberately with `fat-controller-cli -c "/update"` (or re-run
-`fc-install.ps1` with a bumped `versions.json`) and re-run `fc-contract-test.ps1`
-afterwards.
+Then upgrade deliberately with `fat-controller-cli -c "/update"` and re-check the calls in
+`daemon-api.md` afterwards.
 
 ## Uninstall
 

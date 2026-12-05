@@ -36,11 +36,11 @@ a console step unless the user has a pre-provisioned runner token.
 ```
 User wants a job set up
 │
-├─ Is the daemon installed and running?  → run scripts/fc-doctor.ps1
-│   ├─ no  → run scripts/fc-install.ps1   (see references/install.md)
+├─ Is the daemon installed and running?  → check the daemon (see references/daemon-api.md)
+│   ├─ no  → install it by hand (see references/install.md)
 │   └─ yes → continue
 │
-├─ Is the daemon signed in?  (fc-doctor shows "auth: <email>")
+├─ Is the daemon signed in?  (see the identity endpoint in references/daemon-api.md)
 │   ├─ no  → tell the user to run:  fat-controller-cli -c "/login"
 │   │        (interactive browser step, one time — you cannot do it headless
 │   │         without a provisioned runner token; see references/install.md)
@@ -85,16 +85,9 @@ CLI commands: `references/cli.md`.
 - **The daemon is loopback-only.** From another machine you need an SSH tunnel:
   `ssh -L 7654:127.0.0.1:7654 user@runner-host`.
 - **`/import` and `/export` are not implemented by the daemon.** Create jobs one at a
-  time via the API (that's what `scripts/fc-apply-jobs.ps1` does).
+  time via the API (see references/job-recipes.md).
 - **Auto-update can change behaviour under you.** Pin it: see `references/install.md`.
 
-## Scripts in this bundle
+## No helper scripts in this edition
 
-| Script | Use |
-|---|---|
-| `scripts/fc-doctor.ps1` | First thing to run. Prints daemon health, version, signed-in identity, runner + org, job/run counts, and any orphaned runs. Exit 0 = daemon healthy. |
-| `scripts/fc-install.ps1` | Download + SHA-256 verify + install daemon and CLI, create autostart, start the daemon, wait for health. |
-| `scripts/fc-apply-jobs.ps1` | Idempotent upsert of a directory of job JSON files by `name`. Never triggers. `-WhatIf` supported. |
-| `scripts/fc-contract-test.ps1` | Verify the live API still matches this skill's docs. Run after any daemon upgrade. |
-
-Prefer these over ad-hoc `curl` when they fit — they encode the gotchas above.
+The directory edition ships instructions only. Do the same checks by hand: health, version and identity via the daemon API (`references/daemon-api.md`), install steps in `references/install.md`, and job upserts by `name` via the API (`references/job-recipes.md`).

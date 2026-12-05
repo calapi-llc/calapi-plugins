@@ -1,7 +1,7 @@
 # Local daemon REST API
 
-Written against **daemon v0.3.x**. Verified by `scripts/fc-contract-test.ps1`. If the
-contract test fails, this file needs updating.
+Written against **daemon v0.3.x**. If a call here no longer
+matches the live daemon, this file needs updating.
 
 Base URL: `http://127.0.0.1:7654/api` (loopback only). All bodies are JSON.
 
