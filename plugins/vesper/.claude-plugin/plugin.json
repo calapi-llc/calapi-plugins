@@ -16,5 +16,13 @@
     "mcp",
     "excel",
     "agents"
-  ]
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Vesper API key",
+      "description": "Your Vesper key (vsp_mcp_ or vsp_live_) from calapi.ai. Use a key made just for this assistant so it can be revoked alone.",
+      "sensitive": true
+    }
+  }
 }

@@ -53,5 +53,6 @@ SIFMA-US 14:00), 2026-10-12 (equities open, bonds closed), 2026-04-03
 ## Keys
 
 One key per integration, and a separate key for MCP. Never commit keys. In a
-committed `.mcp.json` use `"Authorization": "Bearer ${FINCAL_API_KEY}"`.
+committed `.mcp.json`, keep the key out of the file: use a client setting that
+prompts for it, or an environment-variable reference, never the key itself.
 Patterns page: https://fincalapi.com/patterns

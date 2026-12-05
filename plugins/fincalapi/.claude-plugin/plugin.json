@@ -16,5 +16,14 @@
     "finance",
     "nyse",
     "sifma"
-  ]
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "FinCal API key",
+      "description": "Your FinCal API key (from fincalapi.com). Use a key made for MCP so it can be revoked on its own.",
+      "sensitive": true
+    }
+  },
+  "privacyPolicyUrl": "https://fincalapi.com/privacy"
 }

@@ -13,11 +13,12 @@ SSE endpoint `https://mcp.calapi.ai/sse`, which exists only for older clients.
 Register it in any MCP client that supports remote HTTP servers, with the key
 sent as a bearer token. Keep the key in an environment variable and have the
 client expand it, so the key itself never lands in a config file. Do not paste
-the key into a command or config. Example `.mcp.json`:
+the key into a command or config. Most clients can expand an environment variable in place of YOUR_API_KEY.
+Example `.mcp.json`:
 
 ```json
 { "mcpServers": { "vesper": { "type": "http", "url": "https://mcp.calapi.ai/mcp",
-  "headers": { "Authorization": "Bearer ${VESPER_API_KEY}" } } } }
+  "headers": { "Authorization": "Bearer YOUR_API_KEY" } } } }
 ```
 
 Keys are `vsp_mcp_*` or `vsp_live_*`. Use a key made just for the agent so it
