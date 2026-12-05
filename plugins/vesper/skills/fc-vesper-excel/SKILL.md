@@ -75,7 +75,7 @@ Needs Windows 10 or 11 and 64-bit desktop Excel. No admin rights.
    click **Download Excel add-in** (it is enabled once Vesper is connected).
    It is a signed Windows installer. The same installer is on
    https://app.calapi.ai/downloads.
-3. **Close Excel, run the installer**, then open Excel.
+3. **Close Excel and open the downloaded installer**, then open Excel.
 4. **Sign in from Excel.** On the **Vesper** ribbon tab open the account menu
    and choose **Add account (browser)...**; approve in the browser. No key to
    copy.

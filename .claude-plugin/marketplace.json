@@ -17,7 +17,7 @@
       "homepage": "https://fincalapi.com"
     },
     {
-      "name": "vesper",
+      "name": "calapi-vesper",
       "source": "./plugins/vesper",
       "description": "Vesper (calapi.ai) live-value channels for agents and apps: publish values, subscribe over WebSocket, share channels safely, and connect an assistant through the hosted MCP server. Includes the Excel live-values skill.",
       "category": "developer-tools",

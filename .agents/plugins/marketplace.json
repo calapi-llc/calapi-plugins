@@ -17,7 +17,7 @@
       "category": "Finance"
     },
     {
-      "name": "vesper",
+      "name": "calapi-vesper",
       "source": {
         "source": "local",
         "path": "./plugins/vesper"
