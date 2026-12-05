@@ -19,7 +19,7 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Vesper",
+    "displayName": "Vesper by Calapi",
     "shortDescription": "Live values and channels",
     "longDescription": "Vesper is a live-value network: named channels hold the latest value and push updates to subscribers, scripts, agents, Excel and dashboards. These skills cover publishing and subscribing, sharing channels with grants, invites and read-only guest tokens, connecting agents through the hosted MCP server at mcp.calapi.ai, and live values in Excel. A Vesper API key is required.",
     "developerName": "Calapi LLC",
