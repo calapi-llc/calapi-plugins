@@ -24,6 +24,21 @@ Keys are `vsp_mcp_*` or `vsp_live_*`. Use a key made just for the agent so it
 can be revoked alone. Restart the client after adding the server, then check
 its MCP server list.
 
+## Setting your key
+
+Set `VESPER_API_KEY` in the environment, not in a file the client stores.
+
+- **Windows:** open System Properties > Environment Variables and add a user
+  variable. Avoid `setx` typed into a shell: the command is kept in history.
+- **macOS / Linux:** add `export VESPER_API_KEY=...` to `~/.zshrc` or
+  `~/.bashrc`. Desktop apps on macOS often do not see shell-profile
+  variables, so start the client from a terminal.
+- **Safer:** a secrets manager (macOS Keychain, 1Password CLI, `pass`) that
+  supplies the key only when the client starts.
+
+Restart the client afterwards; it reads the environment at startup. Never put
+the key in a chat, a commit or a shared config.
+
 ## Tools
 
 `whoami`, `list_channels`, `get_channel`, `create_channel`, `update_channel`,
