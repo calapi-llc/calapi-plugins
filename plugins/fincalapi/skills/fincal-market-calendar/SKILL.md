@@ -1,6 +1,6 @@
 ---
 name: fincal-market-calendar
-description: Answer market-calendar questions with FinCal API - is a market open, closed for a holiday or closing early on a date, what time it closes, the next or previous business day, T+N settlement dates, holiday lists, upcoming closures and operating cut-offs (Fedwire, DTC, NSCC, FICC) for NYSE, NASDAQ, AMEX, SIFMA-US, SIFMA-UK, SIFMA-JP, XETRA, LSE, HKEX, SSE, SZSE, JPX, SGX and ASX. Use for any trading-calendar, settlement or "what kind of day is it" question.
+description: Answer market-calendar questions with FinCal API - is a market open, closed for a holiday or closing early on a date, what time it closes, the next or previous business day, T+N settlement dates, holiday lists, upcoming closures, US overnight (23/5) sessions on Nasdaq and NYSE Arca, and operating cut-offs (Fedwire, DTC, NSCC, FICC) for NYSE, NASDAQ, AMEX, SIFMA-US, SIFMA-UK, SIFMA-JP, XETRA, LSE, HKEX, SSE, SZSE, JPX, SGX and ASX. Use for any trading-calendar, settlement or "what kind of day is it" question.
 ---
 
 # Market calendars with FinCal API
@@ -21,6 +21,8 @@ Keys are free: https://fincalapi.com/dashboard/login. Without a key only
 | Settlement date for T+N | `settlement_date` | `/v1/settlement_date?tplus=2` |
 | Holidays in a range, upcoming closures | `holidays_range`, `upcoming` | `/v1/holidays/range`, `/v1/upcoming` |
 | Fedwire, DTC, NSCC, FICC cut-offs | `cutoffs` | `/v1/cutoffs?system=FEDWIRE-FUNDS` |
+| Is Nasdaq or NYSE Arca trading overnight now (23/5) | REST only for now | `/v1/overnight/now?venues=NASDAQ,NYSE_ARCA&tz=Asia/Singapore` |
+| Overnight sessions of a trade date, and exceptions | REST only for now | `/v1/overnight/sessions?date=`, `/v1/overnight/upcoming_exceptions?days=45` |
 
 Start with `market_day_context` for open-ended questions. Dates are
 `YYYY-MM-DD`, local to the calendar's market. Never add time-zone offsets
@@ -43,6 +45,11 @@ yourself.
   holiday is on file. Check `data_through` or the last year `holidays/range`
   returns, and say so rather than failing open.
 - Cut-off status `not_covered` means unknown, not open and not closed.
+- Overnight (23/5): only Nasdaq and NYSE Arca trade 21:00-04:00 ET. The
+  session starting Sunday 21:00 ET belongs to Monday's `trade_date`. `is_open`
+  for NYSE still means 09:30-16:00. Use the `utc` times for arithmetic; never a
+  fixed offset (Asia sees the open an hour earlier after the US clock change in
+  March). Pass on any `warnings` as unconfirmed rules.
 
 ## Errors
 

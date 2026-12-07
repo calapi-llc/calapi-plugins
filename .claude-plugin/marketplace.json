@@ -12,7 +12,7 @@
     {
       "name": "fincalapi",
       "source": "./plugins/fincalapi",
-      "description": "Market calendars for agents and automation: is a market open, early closes, business days, T+N settlement, holidays and operating cut-offs for 14 calendars (NYSE, SIFMA-US, LSE, XETRA, JPX and more). Skills plus an optional MCP connection to mcp.fincalapi.com.",
+      "description": "Market calendars for agents and automation: is a market open, early closes, business days, T+N settlement, holidays, US overnight (23/5) sessions and operating cut-offs for 14 calendars (NYSE, SIFMA-US, LSE, XETRA, JPX and more). Skills plus an optional MCP connection to mcp.fincalapi.com.",
       "category": "finance",
       "homepage": "https://fincalapi.com"
     },
