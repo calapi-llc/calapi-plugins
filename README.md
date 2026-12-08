@@ -6,7 +6,7 @@ Three plugins for Claude Code and OpenAI Codex/ChatGPT, one shared set of `SKILL
 |---|---|---|
 | `fincalapi` | fincal-market-calendar, fincal-ops-guards | mcp.fincalapi.com (key: `FINCAL_API_KEY`) |
 | `vesper` | vesper-publish-subscribe, vesper-sharing-access, vesper-connect-agents, fc-vesper-excel | mcp.calapi.ai (key: `VESPER_API_KEY`) |
-| `fat-controller` | fat-controller-setup, fc-jobs, fc-pages, fc-charts, fc-personality-packs, fc-settings | none (local daemon) |
+| `fat-controller` | fat-controller-setup, fc-jobs, fc-pages, fc-charts, fc-settings | none (local daemon) |
 
 Layout per plugin: `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `skills/`, `assets/`, optional `.mcp.json` (Claude).
 

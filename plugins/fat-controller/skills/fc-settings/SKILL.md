@@ -62,7 +62,7 @@ Type the page name in the command bar.
 | `ACCOUNT` | Profile; organization, role and plan; service keys (org admins); this browser's local machine; whether remote pages are on for the org. |
 | `/api` | Organization ID, personal access tokens (`fcpat_...`) and a ready-to-copy `.env` for scripts. |
 | `/settings` | Show the current console settings. |
-| `/personality` | Pick or rotate Personality Packs (fc-personality-packs skill). |
+| `/personality` | Pick or rotate Personality Packs. |
 | `VESPER` | Connect Vesper (read-only or read + publish), see channels, download the Excel add-in. |
 
 Make the app match the rest of your setup: HTML pages you build receive the

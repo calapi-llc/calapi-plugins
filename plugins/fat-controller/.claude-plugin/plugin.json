@@ -1,6 +1,6 @@
 {
   "name": "fat-controller",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Fat Controller (fatcontroller.app): install the daemon, create and verify scheduled jobs, build live pages and charts, and configure settings, runners and API tokens.",
   "author": {
     "name": "Calapi LLC",
